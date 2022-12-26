@@ -20,3 +20,7 @@
 <h3>Get To Know More About Us :</h3>
 
 <p><strong><a href="https://my-premium-manual-source.com/collections/caterpillar" target="_blank" rel="noreferrer noopener">Caterpillar Service Tools</a> | <a href="https://my-premium-manual-source.com/collections/caterpillar" target="_blank" rel="noreferrer noopener">Cat Diagnostic Tool</a> | <a href="https://my-premium-manual-source.com/collections/diagnostic-adapter" target="_blank" rel="noreferrer noopener">Obd Diagnostic Interface</a> | <a href="https://my-premium-manual-source.com/collections/diagnostic-adapter" target="_blank" rel="noreferrer noopener">Heavy Duty Truck Scanner</a> | <a href="https://my-premium-manual-source.com/collections/diagnostic-software/detroit-diesel" target="_blank" rel="noreferrer noopener">Diesel Diagnostic Tool</a></strong></p>
+
+<h3><em>Contact Us:</em></h3>
+
+<p>Business Name: <strong>My-Premium-Manual-Source</strong><br>Contact Us At : MyPremiumManualSource@gmail.com<br>Country: USA<br>State: New York<br>Phone: +972 52-562-6753<br>Email: MyPremiumManualSource@gmail.com<br>Website: <strong><a href="https://my-premium-manual-source.com/" target="_blank" rel="noreferrer noopener">https://my-premium-manual-source.com/</a></strong></p>
